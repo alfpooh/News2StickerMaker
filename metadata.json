@@ -1,0 +1,6 @@
+{
+  "name": "News Sticker Creator",
+  "description": "기사 텍스트나 URL에서 핵심 키워드를 추출하여 3D 코믹 일러스트 스타일의 스티커와 출처 QR 코드가 포함된 고품질 복사 가능한 이미지를 생성하는 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
